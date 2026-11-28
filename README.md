@@ -12,6 +12,12 @@
 [Prova PatchMe](https://patchme-fabiozagariadev.vercel.app)
 </div>
 
+## English overview
+
+PatchMe turns everyday moments into video game-style patch notes. Follow the prompts to write a patch, then share it as a card. Progress is stored in the browser.
+
+[Try PatchMe](https://patchme-fabiozagariadev.vercel.app/) · [Local setup](#avvio-locale) · [First contribution](https://github.com/fabiozagaria/patchme-game/issues/24)
+
 ## Cos'è PatchMe
 
 PatchMe trasforma amici, persone, momenti e cambiamenti della settimana in finte patch notes ispirate agli aggiornamenti dei videogiochi.
