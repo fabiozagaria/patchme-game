@@ -23,7 +23,7 @@ export const APP_CONFIG = {
   },
   links: {
     github: "https://github.com/fabiozagaria/patchme-game",
-    portfolio: "https://fabio-zagaria-portfolio.vercel.app",
+    portfolio: "https://fabiozagaria.com",
   },
   signature: {
     enabled: true,
